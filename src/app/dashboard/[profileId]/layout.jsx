@@ -16,7 +16,8 @@ function DashboardLayoutContent({ children }) {
   const navItems = [
     { href: `/dashboard/${profileId}/analysis`, label: 'Analytics', icon: '📊' },
     { href: `/dashboard/${profileId}/profile-builder`, label: 'Profile Builder', icon: '👤' },
-    { href: `/dashboard/${profileId}/post-gen`, label: 'Post Generation', icon: '✍️' },
+    { href: `/dashboard/${profileId}/networking`, label: 'Networking', icon: '⛓️‍💥'},
+    // { href: `/dashboard/${profileId}/post-gen`, label: 'Post Generation', icon: '✍️' },
   ];
 
   return (

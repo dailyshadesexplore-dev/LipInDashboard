@@ -46,6 +46,9 @@ export default function ProfileBuilder() {
       </div>
     );
   }
+  if (nicheData?.length === 0) {
+    console.log(nicheData);
+  }
 
   return (
     <div className="p-4">
